@@ -1,0 +1,8 @@
+action-adventure
+html5
+lua-source
+stealth-action
+third-person
+browser-game
+html5-canvas
+javascript
