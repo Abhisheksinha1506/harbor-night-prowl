@@ -8,6 +8,9 @@ Top-down stealth action: slip past twelve harbor guards, use the shadows and rea
 
 **Play it:** https://harbor-night-prowl.vercel.app
 
+
+![harbor-night-prowl Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Stealth systems** — light-level vision (darker = harder to spot),
